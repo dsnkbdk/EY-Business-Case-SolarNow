@@ -1,0 +1,4 @@
+.venv/
+ResidentHouseholdData.csv
+SolarNowMarketData_Full.csv
+SolarNowMarketData_Subset.csv
